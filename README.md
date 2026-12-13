@@ -1,4 +1,4 @@
-![Namit Lakhchowra — Machine learning experiments and writing](./header.svg?v=6d65f1b)
+![Namit Lakhchowra — Machine learning experiments and writing](./network.svg)
 
 I build small models to study what they learn. When does a model start to generalize? And when does it take a shortcut?
 
